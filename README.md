@@ -4,6 +4,9 @@ Christopher Buchberger is a software developer from Austria who is known for
 writing code that works on the first try more often than is statistically
 reasonable.
 
+<img width="616" height="43" alt="image" src="https://github.com/user-attachments/assets/b643ac46-6b6c-4a0c-bd5d-5fe6e4863667" />
+
+
 He is not the footballer. He has never scored a goal, but he has resolved
 merge conflicts that others called unresolvable.
 
